@@ -11,6 +11,13 @@ function createServer() {
             }));
         }
 
+        if (req.method === 'GET' && req.url === '/health') {
+            res.writeHead(200);
+            return res.end(JSON.stringify({
+                status: 'healthy'
+            }));
+        }
+
         res.writeHead(404);
         res.end(JSON.stringify({
             error: 'Not Found'
