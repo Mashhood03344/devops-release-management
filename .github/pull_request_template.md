@@ -14,4 +14,4 @@ Describe the purpose of this change.
 
 ## Impact and rollback
 
-Describe potential impact and rollback considerations.
+- Describe the changes introduced.
